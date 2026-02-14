@@ -1,1 +1,2 @@
 Initial content file1
+Second version file1
